@@ -1,0 +1,10 @@
+101|Marlboro|Mild|50|350000
+102|Sampoerna|Full Flavor|30|320000
+103|Gudang Garam|Filter|40|300000
+104|Djarum|Black|25|280000
+105|Esse|Menthol|20|290000
+106|LA|Purple Boost|55|30500
+107|LA|Mango Boost|60|30500
+108|Camel|Purple Mint|45|35000
+109|Camel|Yellow|40|32000
+110|Twizz|Royal Crush|35|29000
